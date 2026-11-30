@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "@fontsource/barlow-condensed/600.css";
+@import "@fontsource/barlow-condensed/700.css";
+@import "@fontsource/barlow-condensed/800.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+
+/* Tokens aus CLAUDE.md Abschnitt 8. Vereinsfarben sind pro Turnier überschreibbar. */
+:root {
+  --verein-primaer: #1aa3e8;
+  --verein-akzent: #2dd4a7;
+}
+
+@theme {
+  --color-grund: #0a1020;
+  --color-leiste: #0f172a;
+  --color-karte: #16213a;
+  --color-tief: #070c18;
+  --color-rahmen: #26344f;
+  --color-rahmen-chip: #34466a;
+  --color-funk: #0e2a44;
+
+  --color-text: #f8fafc;
+  --color-gedaempft: #94a3b8;
+  --color-sekundaer: #cbd5e1;
+
+  --color-primaer: var(--verein-primaer);
+  --color-akzent: var(--verein-akzent);
+
+  --color-live-flaeche: #2a1215;
+  --color-rot: #ff8a80;
+  --color-rot-rahmen: #93000a;
+  --color-erfolg: #5fd38d;
+
+  --color-platz2: #cbd5e1;
+  --color-platz3: #8fb4d9;
+  --color-platz-rest: #94a3b8;
+
+  --font-display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  --radius-klein: 4px;
+  --radius-karte: 8px;
+
+  --shadow-glow: 0 0 24px rgba(26, 163, 232, 0.25), 0 4px 12px rgba(0, 0, 0, 0.6);
+}
+
+html {
+  background: var(--color-grund);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+}
+
+body {
+  min-height: 100dvh;
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-akzent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

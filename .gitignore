@@ -1,0 +1,13 @@
+node_modules
+.next
+out
+.env*.local
+.env
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+
+# lokale Originale, nicht ins Repo
+stitch_bierturnier_scoreboard.zip
+CLAUDE (1).md
+/rheinschleife-icon.png
